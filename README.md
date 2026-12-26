@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1D3A,55:123B7A,100:F5C518&text=RETAIL%20ANALYTICS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Retail%20Business%20Performance%20%7C%20%E2%82%B911.37%20Cr%20Sales&descAlignY=62&descSize=17&descColor=ffffff" width="100%" />
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ambati4422/Ambati4422/main/assets/project-retail.svg" alt="Project banner with sample dashboard" width="100%" />
+
+</div>
 
 # 🛒 Retail Business Performance & Profitability Analytics
 
@@ -198,3 +202,14 @@ Four tools, one dataset, one set of answers — verified identical everywhere. T
 Project by Jagan Ambati· Files: Excel workbook, my_sql_analysis.sql, my_python_analysis.py,
 Retail_Profitability_Dashboard.pbix (+ PDF export), raw_data CSVs · Dataset: synthetic (seed 42), 2024– 2025
 
+---
+
+<div align="center">
+
+**Built by [Jagan Ambati](https://github.com/Ambati4422)** · Junior Data Analyst @ iLogitek Business Solutions
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-F5C518?style=for-the-badge&logo=netlify&logoColor=071426)](https://bucolic-bavarois-e06cf7.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-123B6D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambati-jagan2002/)
+[![WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919032763795)
+
+</div>

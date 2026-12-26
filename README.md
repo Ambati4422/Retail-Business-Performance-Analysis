@@ -1,3 +1,42 @@
+# 🛒 Retail Business Performance & Profitability Analytics
+
+**End-to-end analysis of 10,000 retail orders (2024–2025): ₹11.37 Cr sales, 17.52% profit margin — and exactly where profit leaks.**
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+## 📊 Headline Results
+
+| KPI | Value |
+|---|---|
+| Total Sales | **₹11.37 Cr** |
+| Total Profit | **₹1.99 Cr** |
+| Profit Margin | **17.52%** |
+| Order Lines / Distinct Orders | 10,000 / 5,905 |
+| Average Order Value | ₹19,249.76 |
+| Loss-Making Lines | 1,483 (14.83%) |
+
+## 🔍 Key Finding
+
+**Discounting is the #1 profit leak.** Margin falls in a straight line as discount rises (correlation −0.87): 27.92% at 0% discount → 12.21% at 10–20% → **−15.97% at 30%+ discount**. Recommendation: **cap routine discounts at 20%.**
+
+## 📈 Monthly Sales Trend
+
+![Monthly sales trend](01_monthly_sales_trend.png)
+
+## 🛠️ Built End-to-End in 4 Tools
+
+Excel (Power Query, PivotTables) → MySQL (schema, window functions) → Python (Pandas, Matplotlib) → Power BI (star schema, 12 DAX measures, 3-page dashboard). Every figure cross-verified across all four tools.
+
+**Author:** Jagan Ambati — Junior Data Analyst
+🌐 [Portfolio](https://bucolic-bavarois-e06cf7.netlify.app) · 💼 [LinkedIn](https://www.linkedin.com/in/ambati-jagan2002/)
+
+---
+
+## 📄 Full Project Documentation
+
 Retail Business Performance & Profitability Analytics
  
 Complete Project Documentation
@@ -156,3 +195,4 @@ Four tools, one dataset, one set of answers — verified identical everywhere. T
  
 Project by Jagan Ambati· Files: Excel workbook, my_sql_analysis.sql, my_python_analysis.py,
 Retail_Profitability_Dashboard.pbix (+ PDF export), raw_data CSVs · Dataset: synthetic (seed 42), 2024– 2025
+
